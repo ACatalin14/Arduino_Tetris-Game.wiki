@@ -199,6 +199,18 @@ Also, this is the place where we calculate the player's score and level, showing
   * number of rows descended by the piece in a full descending process;
   * if equal to **0**, then **Game Over**.
 
+### Constants
+    
+* (TO DO)
+
+### Global variables
+
+* (TO DO)
+
+### Functions
+
+* (TO DO)
+
 ## The "game over" file _End.ino_
 
 The _Ending stage_ of a game comes when it's **Game Over** for the player, he/she being forced to choose one unique option (using the joystick's button) in order to return to the main menu (_the Starting Stage_). Meanwhile, the cursor of the unique option will blink periodically and a nice animation will play on the unplayable matrix.  
