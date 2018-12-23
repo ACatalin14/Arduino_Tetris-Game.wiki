@@ -1,7 +1,7 @@
 # Code overview
 
 This is the place where I try to explain every line of code in as much detail as possible.  
-For a brief description of the project, you can check the [README.md][README.md] file
+For a brief description of the project, you can check the [README.md][README.md] file.
 
 ## The project's structure
 
